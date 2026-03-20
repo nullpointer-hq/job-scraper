@@ -1,0 +1,10 @@
+keyword: ""
+output_dir: "output"
+max_results: 50
+log_file: "scraper.log"
+
+# Available sources: remoteok, remotive, weworkremotely
+# weworkremotely requires: pip install playwright && playwright install chromium
+sources:
+  - remoteok
+  - remotive
